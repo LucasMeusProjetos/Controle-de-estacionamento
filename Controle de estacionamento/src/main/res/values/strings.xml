@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Estacionamento</string>
+    <string name="tituloApp">Agenda</string>
+    <string name="labelCodigo">Código</string>
+    <string name="labelDataE">Data de Entrada</string>
+    <string name="labelHoraE">Hora de Entrada</string>
+    <string name="labelDataS">Data de Saída</string>
+    <string name="labelHoraS">Hora de Saída</string>
+    <string name="labelPlaca">Placa</string>
+    <string name="botaoCalcular">Calcular</string>
+</resources>

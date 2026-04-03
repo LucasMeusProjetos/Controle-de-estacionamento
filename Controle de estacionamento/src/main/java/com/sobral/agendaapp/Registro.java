@@ -1,5 +1,7 @@
 package com.sobral.agendaapp;
 
+import com.google.type.DateTime;
+
 import java.util.Date;
 
 public class Registro {
@@ -9,8 +11,10 @@ public class Registro {
     private Date dataEvento;
     private String descricao;
 
+    private String placa;
+
     //Criar um construtor - Sem parâmetro
-    public Registro(){
+    public Registro(String plac, DateTime dataentrad, Date dat, DateTime datasaid, DateTime horasaid, DateTime horaentrad){
         this.codigo     = 0;
         this.assunto    = "";
         this.dataEvento = new Date();//0000/00/00
